@@ -1,0 +1,6 @@
+@JwtBasedWebApi_HostAddress = http://localhost:5004
+
+GET {{JwtBasedWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
